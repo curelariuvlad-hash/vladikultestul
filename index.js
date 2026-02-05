@@ -11,6 +11,12 @@ app.get('/', (req,res)=>{
 
 
 });
+app.get('/backhome/:name', (req,res)=>{
+	const name = req.params.name;
+	console.log('Test merge acum');
+	res.send(`Salut merge pana la urma ${port}asdasdadsa, ${name}!`);
+});
+
 
 
 app.listen(port, ()=>{
